@@ -71,14 +71,14 @@ function adjustLimitBar(spent,cap) {
 
 //shows the new transaction content for the box
 function newTrans() {
-    document.title="Budgeter - New Transaction"
+    document.title="Budgeter / New Transaction"
     document.getElementById("newTransaction").style.display="block"
     document.getElementById("adjustIncome").style.display="none"
 }
 
 //shows the adjust income context for the box
 function adjIncome() {
-    document.title="Budgeter - Adjust Income"
+    document.title="Budgeter / Adjust Income"
     document.getElementById("newTransaction").style.display="none"
     document.getElementById("adjustIncome").style.display="block"
 }
@@ -92,7 +92,7 @@ function openBox(box,bg) {
 
 //closes the new transaction/adjust income box
 function closeBox(box,bg) {
-    document.title="Budgeter - Home"
+    document.title="Budgeter / Home"
     box.style.top="0px"
     box.style.opacity="0"
     bg.style.opacity="0"
