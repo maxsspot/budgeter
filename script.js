@@ -31,6 +31,8 @@ function eventListeners() {
         itemName=document.getElementById("itemName")
         itemCost=document.getElementById("itemCost")
         addToHistory(itemName,itemCost)
+        itemName.value=""
+        itemCost.value=""
         closeBox(box,bg)
     })
 }
@@ -45,7 +47,7 @@ function addToHistory(itemName,itemCost) {
     })
     purchase.className="purchase"
 
-    purchaseBox.appendChild(purchase)
+    purchaseBox.prepend(purchase)
 }
 
 //changes the backof house money spent and the shown spent
