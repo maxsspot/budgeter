@@ -30,7 +30,7 @@ function eventListeners() {
         spent=changeSpent(spent,shownSpent,cap)
         itemName=document.getElementById("itemName")
         itemCost=document.getElementById("itemCost")
-        addToHistory(itemName,itemCost,showSpent,cap)
+        addToHistory(itemName,itemCost,shownSpent,cap)
         itemName.value=""
         itemCost.value=""
         closeBox(box,bg)
