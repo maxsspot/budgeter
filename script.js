@@ -44,7 +44,7 @@ function addToHistory(itemName,itemCost,spent,shownSpent,cap) {
     purchase.textContent=`${itemName.value} - $${itemCost.value}`
     purchase.addEventListener("click",function() {
         purchaseBox.removeChild(this)
-        changeSpent(spent-itemCost,shownSpent,cap)
+        changeSpent(spent-parseFloat(itemCost.value),shownSpent,cap)
     })
     purchase.className="purchase"
 
