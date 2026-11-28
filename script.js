@@ -30,14 +30,14 @@ function eventListeners() {
         spent=changeSpent(spent,shownSpent,cap)
         itemName=document.getElementById("itemName")
         itemCost=document.getElementById("itemCost")
-        addToHistory(itemName,itemCost,shownSpent,cap)
+        addToHistory(itemName,itemCost,spent,shownSpent,cap)
         itemName.value=""
         itemCost.value=""
         closeBox(box,bg)
     })
 }
 
-function addToHistory(itemName,itemCost) {
+function addToHistory(itemName,itemCost,spent,shownSpent,cap) {
     let purchaseBox=document.getElementById("purchases")
 
     let purchase=document.createElement("p")
