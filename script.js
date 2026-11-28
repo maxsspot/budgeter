@@ -30,7 +30,7 @@ function eventListeners() {
         spent=changeSpent(spent,shownSpent,cap)
         itemName=document.getElementById("itemName")
         itemCost=document.getElementById("itemCost")
-        addToHistory(itemName,itemCost)
+        addToHistory(itemName,itemCost,showSpent,cap)
         itemName.value=""
         itemCost.value=""
         closeBox(box,bg)
@@ -44,6 +44,7 @@ function addToHistory(itemName,itemCost) {
     purchase.textContent=`${itemName.value} - $${itemCost.value}`
     purchase.addEventListener("click",function() {
         purchaseBox.removeChild(this)
+        changeSpent(spent-itemCost,shownSpent,cap)
     })
     purchase.className="purchase"
 
