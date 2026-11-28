@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link href="https://fonts.googleapis.com/css2?family=Valley+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<title>Budgeter / Home</title>
+	</head>
+	<body onload="eventListeners()">
+		<div id="blackBg">
+			<div id="box" class="box">
+				<button id="closeBox">×</button><br><br>
+				<div id="newTransaction">
+					<p class="header">New Transaction</p><br>
+					<div class="invisBorder">
+						<p><span id="nameLabel">Name</span><span id="costLabel">Cost</span></p>
+						<input id="itemName" class="tInput" />
+						<input id="itemCost" class="tInput" />
+						<br>
+						<button class="oButtons" id="finalAddTransaction">Add Transaction</button>
+						<br><br>
+					</div>
+				</div>
+				<div id="adjustIncome">
+					<p class="header">Adjust Income</p>
+					<br>
+					<div class="invisBorder">
+						<p id="incomeLabel">Income</p>
+						<input id="income" class="tInput" /><br><br>
+						<button class="oButtons" id="finalAdjustIncome">Adjust Income</button>
+						<br><br>
+					</div>
+				</div>
+			</div>
+		</div>
+		<br>
+		<div id="periodInfo" class="box">
+			<br>
+			<p id="transactionPeriod">
+				<span id="tMonth"></span>
+				<span id="tDay">1</span>
+				-
+				<span id="eMonth"></span>
+				<span id="eDay"></span>
+			</p><br>
+			<p id="monthlyPayment">
+				$<span id="alreadyUsed">0.00</span> /
+				$<span id="limit">0.00</span> 
+			</p>
+			<div id="progressBar">
+				<div id="usage"></div>
+			</div>
+			<br>
+		</div>
+
+		<br><button id="addTransaction" class="oButtons">New Transaction</button>
+		<button id="addIncome" class="oButtons">Adjust Income</button><br><br>
+		
+		<div id="paymentInfo" class="box">
+			<br><p class="header">Transaction History</p><br>
+			<div id="purchases"></div>
+		</div>
+	</body>
+</html>
