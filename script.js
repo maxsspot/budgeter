@@ -31,8 +31,6 @@ function eventListeners() {
         itemName=document.getElementById("itemName")
         itemCost=document.getElementById("itemCost")
         addToHistory(itemName,itemCost,spent,shownSpent,cap)
-        itemName.value=""
-        itemCost.value=""
         closeBox(box,bg)
     })
 }
@@ -48,6 +46,8 @@ function addToHistory(itemName,itemCost,spent,shownSpent,cap) {
         console.log(itemCost.value)
         console.log(parseFloat(itemCost.value))
         changeSpent(spent-parseFloat(itemCost.value),shownSpent,cap)
+        itemName.value=""
+        itemCost.value=""
     })
     purchase.className="purchase"
 
