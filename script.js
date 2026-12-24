@@ -53,7 +53,7 @@ function addToHistory(itemName,itemCost,spent,shownSpent,cap,items) {
     purchase.addEventListener("click",function() {
         purchaseBox.removeChild(this)
         //console.log(itemCost.value*-1)
-        changeSpent(parseFloat(itemCost.value)*-1,shownSpent,cap)
+        changeSpent(items[itemName]*-1,shownSpent,cap)
         itemName.value=""
         itemCost.value=""
     })
