@@ -39,7 +39,7 @@ function eventListeners() {
 
 function purchasedItems(){
     items={}
-    console.log(items)
+    return items
 }
 
 function addToHistory(itemName,itemCost,spent,shownSpent,cap,items) {
