@@ -43,7 +43,7 @@ function purchasedItems(){
 }
 
 function addToHistory(itemName,itemCost,spent,shownSpent,cap,items) {
-    items[itemName]=itemCost.value
+    items[itemName]="hi"
     console.log(item[itemsName])
     
     let purchaseBox=document.getElementById("purchases")
