@@ -3,12 +3,14 @@ document.addEventListener("DOMContentLoaded",setDateInfo)
 function eventListeners() {
     const box=document.getElementById("box")
     const bg=document.getElementById("blackBg")
-
+    
     const shownSpent=document.getElementById("alreadyUsed")
     const shownCap=document.getElementById("limit")
     let spent=Number(shownSpent.textContent)
     let cap=Number(shownCap.textContent)
 
+    const items=purchasedItems()
+    
     document.getElementById("closeBox").addEventListener("click",function() {
         closeBox(box,bg)
     })
@@ -33,6 +35,11 @@ function eventListeners() {
         addToHistory(itemName,itemCost,spent,shownSpent,cap)
         closeBox(box,bg)
     })
+}
+
+function purchasedItems(){
+    items={}
+    console.log(items)
 }
 
 function addToHistory(itemName,itemCost,spent,shownSpent,cap) {
